@@ -18,8 +18,8 @@ This repository is created for learning and practicing Jenkins CI/CD pipelines.
 - AWS
 
 ## Progress
-- [x] Jenkins installed
-- [x] GitHub integration
+- [ok] Jenkins installed
+- [ok] GitHub integration
 - [ ] First pipeline
 - [ ] Automated deployment
 
